@@ -51,9 +51,7 @@ const outputBox = document.getElementById("hasil");
   console.log(`Transaksi ${nama} berhasil diproses.`);
 };
 
-// 3. Event Listener
-btn.addEventListener("click", hitungTotal);
-btnReset.addEventListener("click", resetForm);
+
 
 // 4. Fungsi Reset
 const resetForm = () => {
@@ -64,4 +62,8 @@ const resetForm = () => {
   outputBox.innerHTML = "<p id='labelHasil'>Hasil perhitungan akan muncul di sini.</p>";
   outputBox.style.backgroundColor = "#e9ecef";
 };
+
+// 3. Event Listener
+btn.addEventListener("click", hitungTotal);
+btnReset.addEventListener("click", resetForm);
 
